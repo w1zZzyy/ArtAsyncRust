@@ -15,7 +15,7 @@ use tracing::{error, info};
 
 // Секретный ключ и URL основного сервиса — как в оригинале.
 const SERVICE_SECRET_KEY: &str = "a1b2c3d4e5f67890";
-const MAIN_SERVICE_URL: &str = "http://backend:8080";
+const MAIN_SERVICE_URL: &str = "http://localhost:8080";
 
 #[derive(Clone)]
 struct AppState {
